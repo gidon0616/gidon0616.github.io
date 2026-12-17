@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gidon0616.github.io/tenant-doc-kit/sitemap.xml
+Sitemap: https://gidon0616.github.io/boss-labor-kit/sitemap.xml
